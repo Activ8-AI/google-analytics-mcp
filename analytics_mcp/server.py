@@ -25,6 +25,12 @@ from analytics_mcp.coordinator import mcp
 from analytics_mcp.tools.admin import info  # noqa: F401
 from analytics_mcp.tools.reporting import realtime  # noqa: F401
 from analytics_mcp.tools.reporting import core  # noqa: F401
+from analytics_mcp.tools.agents import agent_roster  # noqa: F401
+from analytics_mcp.tools.agents import agent_orchestrator  # noqa: F401
+from analytics_mcp.tools.agents import prime_relay  # noqa: F401
+from analytics_mcp.tools.agents import evidence_pipeline  # noqa: F401
+from analytics_mcp.tools.agents import teamwork_execution  # noqa: F401
+from analytics_mcp.tools.agents import notion_governance  # noqa: F401
 
 
 def run_server() -> None:
